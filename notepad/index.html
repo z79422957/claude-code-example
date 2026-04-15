@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>记事本</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <!-- 左侧：笔记列表 -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <h1 class="sidebar-title">我的笔记</h1>
+        <button class="btn-new" id="btnNew">+ 新建</button>
+      </div>
+      <ul class="note-list" id="noteList"></ul>
+    </aside>
+
+    <!-- 右侧：编辑区 -->
+    <main class="editor">
+      <div class="editor-empty" id="editorEmpty">
+        <p>点击左上角新建一条笔记</p>
+      </div>
+      <div class="editor-content" id="editorContent" style="display:none;">
+        <div class="editor-header">
+          <input class="editor-title" id="editorTitle" type="text" placeholder="笔记标题" />
+          <button class="btn-delete" id="btnDelete">删除</button>
+        </div>
+        <textarea class="editor-body" id="editorBody" placeholder="开始记录..."></textarea>
+        <div class="editor-footer">
+          <span id="statusText">自动保存</span>
+          <span id="wordCount">0 字</span>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
